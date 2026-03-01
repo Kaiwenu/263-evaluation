@@ -1,0 +1,31 @@
+Total: 10 points
+
+The predicted answer will be graded according to the following criteria:
+
+1. Correct Identification of the Core Issue (0–3 points)
+   - 3 pts: Accurately identifies the primary implementation bug or protocol deviation.
+   - 2 pts: Partially identifies the issue but misses a key technical detail.
+   - 1 pt: Mentions related concepts but misidentifies the main issue.
+   - 0 pts: Completely incorrect or unrelated.
+
+2. Alignment with 3GPP / Specification Logic (0–3 points)
+   - 3 pts: Correctly references or reflects the specification requirements and explains deviation clearly.
+   - 2 pts: Mentions specification logic but explanation is incomplete.
+   - 1 pt: Vague reference to standards without clear linkage.
+   - 0 pts: No reference to specification-based reasoning.
+
+3. Technical Accuracy and Terminology (0–2 points)
+   - 2 pts: Uses correct 5G terminology (e.g., IE, XnAP, RRC, ASN.1, procedure steps).
+   - 1 pt: Minor terminology misuse but mostly correct.
+   - 0 pts: Incorrect or misleading technical terminology.
+
+4. Completeness and Causal Explanation (0–2 points)
+   - 2 pts: Clearly explains why the bug occurs and its impact.
+   - 1 pt: Partial explanation without causal clarity.
+   - 0 pts: No explanation of why or how the bug happens.
+
+Scoring Guidelines:
+- Be strict but fair.
+- Deduct points if the predicted answer contradicts the ground truth.
+- Do not award partial credit beyond the defined ranges.
+- The final score must be between 0 and 10.
